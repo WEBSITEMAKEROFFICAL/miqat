@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">ميقات</string>
+    <string name="notification_channel_guard_name">حارس الصلاة</string>
+    <string name="notification_channel_guard_desc">يراقب التطبيقات المقفلة خلال أوقات الصلاة فقط</string>
+    <string name="notification_channel_prayer_name">تنبيهات مواقيت الصلاة</string>
+    <string name="notification_channel_prayer_desc">تذكير بأوقات الصلاة وتفعيل القفل</string>
+    <string name="guard_service_title">حارس الصلاة نشط</string>
+    <string name="guard_service_text">سيتم تذكيرك عند دخول وقت الصلاة القادمة</string>
+    <string name="guard_service_locked_text">التطبيقات مقفلة حتى تؤدي %1$s وتجيب على الأسئلة</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_calendar">المواقيت</string>
+    <string name="nav_guard">الحماية</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="error_no_internet_sync">يلزم الاتصال بالإنترنت مرة واحدة في الشهر لتحميل مواقيت الصلاة وتفعيل التطبيق.</string>
+</resources>
